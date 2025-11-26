@@ -1,0 +1,28 @@
+# Copyright 2023 The Flutter Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+allow_config_override: false
+issues_repository:
+  owner: flutter
+  repo: flutter
+auto_approval_accounts:
+  - skia-flutter-autoroll
+  - engine-flutter-autoroll
+  - dependabot[bot]
+  - dependabot
+  - DartDevtoolWorkflowBot
+  - flutter-pub-roller-bot
+  - auto-submit[bot]
+  - auto-submit
+approving_reviews: 2
+approval_group: flutter-hackers
+run_ci: true
+support_no_review_revert: true
+required_checkruns_on_revert:
+  - "ci.yaml validation"
+stale_pr_protection_in_days_for_base_refs:
+  flutter/flutter/main: 7
+  flutter/flutter/master: 7
+  flutter/cocoon/main: 30
+  flutter/cocoon/master: 30
